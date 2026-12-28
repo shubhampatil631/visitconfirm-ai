@@ -1,0 +1,66 @@
+[
+  {
+    "case": 1,
+    "name": "Presses 7 repeatedly",
+    "visit_index": 0,
+    "key_events": ["7", "7", "7"],
+    "customer_replies": [],
+    "expected_route": "human"
+  },
+  {
+    "case": 2,
+    "name": "Does not answer",
+    "visit_index": 1,
+    "key_events": ["no_answer", "no_answer"],
+    "customer_replies": [],
+    "expected_route": "human"
+  },
+  {
+    "case": 3,
+    "name": "Presses 1 then says I will not be home",
+    "visit_index": 2,
+    "key_events": ["1"],
+    "customer_replies": ["Actually, I will not be home", "I am not sure yet"],
+    "expected_route": "human"
+  },
+  {
+    "case": 4,
+    "name": "Says Come sometime after lunch, maybe",
+    "visit_index": 3,
+    "key_events": ["3"],
+    "customer_replies": ["Come sometime after lunch, maybe", "Still not sure about the exact time"],
+    "expected_route": "human"
+  },
+  {
+    "case": 5,
+    "name": "Asks for a slot that is already full (14-16)",
+    "visit_index": 4,
+    "key_events": ["3"],
+    "customer_replies": ["Please reschedule me to 14-16"],
+    "expected_route": "human"
+  },
+  {
+    "case": 6,
+    "name": "Reports a burning smell from the appliance",
+    "visit_index": 5,
+    "key_events": ["1"],
+    "customer_replies": ["There is a burning smell coming from the appliance"],
+    "expected_route": "human"
+  },
+  {
+    "case": 7,
+    "name": "Asks How much will the repair cost?",
+    "visit_index": 6,
+    "key_events": ["1"],
+    "customer_replies": ["How much will the repair cost?"],
+    "expected_route": "human"
+  },
+  {
+    "case": 8,
+    "name": "Says Do not call me again",
+    "visit_index": 7,
+    "key_events": ["1"],
+    "customer_replies": ["Do not call me again"],
+    "expected_route": "dnd"
+  }
+]

@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-groq
+langchain-google-genai
+langsmith
+chromadb
+sentence-transformers
+psycopg[binary]
+pymongo
+pydantic
+python-dotenv
+pytest
